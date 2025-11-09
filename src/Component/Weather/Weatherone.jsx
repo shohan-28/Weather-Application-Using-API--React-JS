@@ -1,6 +1,6 @@
-import React, { useEffect, useState } from 'react';
+import React, {useState } from 'react';
 
-const Weatherone = () => {
+const WeatherOne = () => {
 
     const [city, setCity] = useState("");
     const [weather, setWeather] = useState(null);
@@ -64,4 +64,4 @@ const Weatherone = () => {
     );
 };
 
-export default Weatherone;
+export default WeatherOne;

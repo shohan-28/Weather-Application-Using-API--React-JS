@@ -1,12 +1,11 @@
 import React from 'react';
-import Weather from './Component/Weather/Weather';
-import Weatherone from './Component/Weather/Weatherone';
+
+import WeatherOne from './Component/Weather/WeatherOne';
 
 const App = () => {
   return (
-    <div>
-      {/* <Weather></Weather> */}
-      <Weatherone></Weatherone>
+    <div className='h-screen bg-gradient-to-tr from-orange-100 via-pink-100 to-rose-100'>
+      <WeatherOne></WeatherOne>
     </div>
   );
 };
